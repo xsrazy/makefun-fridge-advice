@@ -75,6 +75,11 @@ after the damage is done rather than advice to do something terrible.
 Running this program writes the winning line to /output/entry.txt.
 The line is 118 characters long, inside the gate of 1 to 280
 characters, and it is written as UTF-8 text.
+
+Coordinator revision: this docstring was expanded in a second pass to
+record the revision explicitly and to restate the winning reasoning
+once more. The entry line itself is unchanged, and so is the program
+that writes it.
 """
 
 from pathlib import Path
